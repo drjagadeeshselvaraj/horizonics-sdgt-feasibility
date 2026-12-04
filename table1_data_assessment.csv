@@ -1,0 +1,7 @@
+Quantity,Value,Confidence
+"Distinct SDGT individuals, 2001–2023","About 1,457 (after merging spelling variants)",Medium. 141 entries without DOB are not merged
+"Removal entries, 2001–2023",211 (187 with DOB),Medium
+Events in the analysis cohort,"92, from 29 removal actions",Medium. 79 of 92 events share an action
+Matched under v1.0 key,114 of 138 removed individuals with DOB (83%),Medium
+"Added by v1.1, false-match check",20 of 20 SAME (lower bound about 83%),Medium. Small sample
+"Rejected by v1.1, missed-match check",0 of 10 SAME (upper bound about 31%),Low. Small sample; candidate pool only

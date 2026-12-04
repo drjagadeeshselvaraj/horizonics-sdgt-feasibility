@@ -1,0 +1,154 @@
+CALIBRATION LABELING SHEET (blind). Seed 20261203. Rule v1.1.
+Label each pair SAME or DIFFERENT using the designation text only. Do not look at sealed_rule_outputs.json.
+30 pairs, shuffled. Pair order does not reveal the rule outcome.
+
+== P01
+REMOVAL (11/22/21): WADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. LUDHIANVI, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): LADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LUDHIANVI, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P02
+REMOVAL (01/27/06): MANSOUR-FATTOUH, Zeinab, Zurich, Switzerland
+DESIGNATION (09/10/01): MANSOUR-FATTOUH, Zeinab, Zurich, Switzerland
+LABEL: ____
+
+== P03
+REMOVAL (11/22/21): LADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LUDHIANVI, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): WADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. LUDHIANVI, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P04
+REMOVAL (10/21/14): MEHSUD, Hakimullah (a.k.a. MEHSUD, Hakeemullah; a.k.a. "ZULFIQAR"), Pakistan; DOB 1979
+DESIGNATION (09/01/10): MEHSUD, Hakimullah (a.k.a. MEHSUD, Hakeemullah; a.k.a. "ZULFIQAR"), Pakistan; DOB 1979
+LABEL: ____
+
+== P05
+REMOVAL (11/22/21): HABBASH, George (a.k.a. HABASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+DESIGNATION (09/10/19): HABASH, George (a.k.a. HABBASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE (individual) [SDT]. - to- HABASH, George (a.k.a. HABBASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+LABEL: ____
+
+== P06
+REMOVAL (01/08/10): HUBER, Albert Friedrich Armand (a.k.a. HUBER, Ahmed), Mettmenstetten, Switzerland; DOB 1927
+DESIGNATION (09/10/01): HUBER, Albert Friedrich Armand (a.k.a. HUBER, Ahmed), Mettmenstetten, Switzerland; DOB 1927
+LABEL: ____
+
+== P07
+REMOVAL (06/21/17): SALAH, Muhammad (a.k.a. HASANAYN, Nasr Fahmi Nasr)
+DESIGNATION (02/08/06): AL-BASHIR, Muhammad (a.k.a. ALBASHIR, Mohammed; a.k.a. AL-FAQI, Bashir Mohammed Ibrahim; a.k.a. AL-FAQIH, Abd al-Rahman; a.k.a. AL- KHATAB, Abd Al Rahman; a.k.a. ISMAIL, Mohammed; a.k.a. MOHAMMED, Al-Basher; a.k.a. "ABU ABD AL-RAHMAN"; a.k.a. "ABU KHALID"; a.k.a. "ABU MOHAMMED"; a.k.a. "MAHMUD"; a.k.a. "MUSTAFA"), Birmingham, United Kingdom; DOB 15
+LABEL: ____
+
+== P08
+REMOVAL (06/21/17): SALAH, Muhammad (a.k.a. HASANAYN, Nasr Fahmi Nasr)
+DESIGNATION (09/10/19): ATIF, Muhammad (a.k.a. ABDULLAH, Sheikh Taysir; a.k.a. ABU SITTA, Subhi; a.k.a. AL-MASRI, Abu Hafs; a.k.a. ATEF, Muhammad; a.k.a. ATIF, Mohamed; a.k.a. EL KHABIR, Abu Hafs el Masry; a.k.a. "ABU HAFS"; a.k.a. "TAYSIR"); DOB 1951; alt. DOB 1956; alt. DOB 1944; POB Alexandria, Egypt
+LABEL: ____
+
+== P09
+REMOVAL (11/22/21): LUDHIANVI, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): LADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LUDHIANVI, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P10
+REMOVAL (06/21/17): SALAH, Muhammad (a.k.a. HASANAYN, Nasr Fahmi Nasr)
+DESIGNATION (02/08/06): ALBASHIR, Mohammed (a.k.a. AL-BASHIR, Muhammad; a.k.a. AL-FAQI, Bashir Mohammed Ibrahim; a.k.a. AL-FAQIH, Abd al-Rahman; a.k.a. AL- KHATAB, Abd Al Rahman; a.k.a. ISMAIL, Mohammed; a.k.a. MOHAMMED, Al-Basher; a.k.a. "ABU ABD AL-RAHMAN"; a.k.a. "ABU KHALID"; a.k.a. "ABU MOHAMMED"; a.k.a. "MAHMUD"; a.k.a. "MUSTAFA"), Birmingham, United Kingdom; DOB 15
+LABEL: ____
+
+== P11
+REMOVAL (11/22/21): HABBASH, George (a.k.a. HABASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+DESIGNATION (09/10/19): HABBASH, George (a.k.a. HABASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE (individual) [SDT]. - to- HABBASH, George (a.k.a. HABASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+LABEL: ____
+
+== P12
+REMOVAL (11/22/21): LUDHIANVI, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): LUDHIANVI, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P13
+REMOVAL (02/05/13): ALI, Abbas Abdi, Mogadishu, Somalia
+DESIGNATION (09/10/01): ALI, Abbas Abdi, Mogadishu, Somalia
+LABEL: ____
+
+== P14
+REMOVAL (03/02/10): ZIA, Mohammad (a.k.a. ZIA, Ahmad), c/o Ahmed Shah s/o Painda Mohammad al-Karim Set, Peshawar, Pakistan; c/o Alam General Store Shop 17, Awami Market, Peshawar, Pakistan; c/o Zahir Shah s/o Murad Khan Ander Sher, Peshawar, Pakistan
+DESIGNATION (04/15/10): The following [SDGT] entries have been added to OFAC's SDN list: AZHAR, Mohammad (a.k.a. MAHAZAR, Maulawi Mohammad; a.k.a. MAZAR, Hakim Muhammed; a.k.a. MAZAR, Maulana; a.k.a. MAZHAR, Hakeem Mohammad; a.k.a. MAZHAR, Hakim; a.k.a. MAZHAR, Maulana Hakim Mohammad; a.k.a. MAZHAR, Mohammad; a.k.a. MAZHAR, Mohammed; a.k.a. MAZHAR, Molana; a.k.a. MAZHAR, 
+LABEL: ____
+
+== P15
+REMOVAL (06/21/17): SALAH, Muhammad (a.k.a. HASANAYN, Nasr Fahmi Nasr)
+DESIGNATION (09/29/15): FACHRI, Muhammad (a.k.a. FACHRIA, Muhammad; a.k.a. FACHRY, Muhammad; a.k.a. FEBRIWANSAH, Tuwah; a.k.a. FEBRIWANSYAH BIN ARIF HASRUDIN, Tuah; a.k.a. FEBRIWANSYAH, Tuah), Jalan Baru LUK, No. 1 RT 05/07, Kelurahan Bhakti Jaya, Setu Sub-District, Pamulang District, Tangerang Selatan, Banten Province, Indonesia; DOB 18 Feb 1968; POB Jakarta, Indonesia; 
+LABEL: ____
+
+== P16
+REMOVAL (06/21/17): SALAH, Muhammad (a.k.a. HASANAYN, Nasr Fahmi Nasr)
+DESIGNATION (09/29/15): FACHRIA, Muhammad (a.k.a. FACHRI, Muhammad; a.k.a. FACHRY, Muhammad; a.k.a. FEBRIWANSAH, Tuwah; a.k.a. FEBRIWANSYAH BIN ARIF HASRUDIN, Tuah; a.k.a. FEBRIWANSYAH, Tuah), Jalan Baru LUK, No. 1 RT 05/07, Kelurahan Bhakti Jaya, Setu Sub-District, Pamulang District, Tangerang Selatan, Banten Province, Indonesia; DOB 18 Feb 1968; POB Jakarta, Indonesia; 
+LABEL: ____
+
+== P17
+REMOVAL (11/22/21): YULDASHEV, Tohir (a.k.a. YULDASHEV, Takhir), Uzbekistan
+DESIGNATION (09/10/01): YULDASHEV, Takhir (a.k.a. YULDASHEV, Tohir), Uzbekistan
+LABEL: ____
+
+== P18
+REMOVAL (03/02/10): ZIA, Mohammad (a.k.a. ZIA, Ahmad), c/o Ahmed Shah s/o Painda Mohammad al-Karim Set, Peshawar, Pakistan; c/o Alam General Store Shop 17, Awami Market, Peshawar, Pakistan; c/o Zahir Shah s/o Murad Khan Ander Sher, Peshawar, Pakistan
+DESIGNATION (04/15/10): MAZHAR, Mohammed (a.k.a. AZHAR, Mohammad; a.k.a. MAHAZAR, Maulawi Mohammad; a.k.a. MAZAR, Hakim Muhammed; a.k.a. MAZAR, Maulana; a.k.a. MAZHAR, Hakeem Mohammad; a.k.a. MAZHAR, Hakim; a.k.a. MAZHAR, Maulana Hakim Mohammad; a.k.a. MAZHAR, Mohammad; a.k.a. MAZHAR, Molana; a.k.a. MAZHAR, Molavi Muhammad), ST 1/A, Block 2, Gulshan-e- Iqbal, Karachi, Pak
+LABEL: ____
+
+== P19
+REMOVAL (03/02/10): ZIA, Mohammad (a.k.a. ZIA, Ahmad), c/o Ahmed Shah s/o Painda Mohammad al-Karim Set, Peshawar, Pakistan; c/o Alam General Store Shop 17, Awami Market, Peshawar, Pakistan; c/o Zahir Shah s/o Murad Khan Ander Sher, Peshawar, Pakistan
+DESIGNATION (08/03/16): ABRINI, Mohammad (a.k.a. ABRINI, Mohamed; a.k.a. ABRINI, Mohammed), Belgium; DOB 27 Dec 1984; nationality Belgium; alt. nationality Morocco
+LABEL: ____
+
+== P20
+REMOVAL (11/22/21): AHMAD, Mustafa Muhammad (a.k.a. SAI'ID, Shaykh); POB Egypt
+DESIGNATION (08/29/17): The following [SDGT] entries have been added to OFAC's SDN List: AL-MANSUR, Salim Mustafa Muhammad (a.k.a. MANSUR AL-IFRI, Salim Mustafa Muhammad; a.k.a. MANSUR, Salim; a.k.a. MUSTAFA, Salim Mansur; a.k.a. "AL-IFRI, Saleem"; a.k.a. "AL-SHAKLAR, Hajji Salim"), Mersin, Turkey; Istanbul, Turkey; Adana, Turkey; DOB 1959; nationality Iraq; Gender Male
+LABEL: ____
+
+== P21
+REMOVAL (08/27/02): ALI, Abdi Abdulaziz, Drabantvagen 21, Spanga 177 50, Sweden; DOB 01 Jan 1955
+DESIGNATION (09/10/01): ALI, Abdi Abdulaziz, Drabantvagen 21, Spanga 177 50, Sweden; DOB 01 Jan 1955
+LABEL: ____
+
+== P22
+REMOVAL (11/22/21): WADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. LUDHIANVI, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): WADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. LUDHIANVI, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P23
+REMOVAL (11/22/21): LADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LUDHIANVI, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): LADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LUDHIANVI, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P24
+REMOVAL (11/22/21): WADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. LUDHIANVI, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): LUDHIANVI, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P25
+REMOVAL (08/24/06): The following [SDGT] entries have been removed from OFAC's SDN list: ALI, Yusaf Ahmed, Hallbybacken 15, Spanga 70, Sweden; DOB 20 Nov 74
+DESIGNATION (09/10/01): ALI, Yusaf Ahmed, Hallbybacken 15, Spanga 70, Sweden; DOB 20 Nov 1974
+LABEL: ____
+
+== P26
+REMOVAL (11/22/21): HABASH, George (a.k.a. HABBASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+DESIGNATION (09/10/19): HABBASH, George (a.k.a. HABASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE (individual) [SDT]. - to- HABBASH, George (a.k.a. HABASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+LABEL: ____
+
+== P27
+REMOVAL (11/22/21): LADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LUDHIANVI, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): LUDHIANVI, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P28
+REMOVAL (11/22/21): HABASH, George (a.k.a. HABBASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+DESIGNATION (09/10/19): HABASH, George (a.k.a. HABBASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE (individual) [SDT]. - to- HABASH, George (a.k.a. HABBASH, George); Secretary General of POPULAR FRONT FOR THE LIBERATION OF PALESTINE
+LABEL: ____
+
+== P29
+REMOVAL (11/22/21): LUDHIANVI, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. WADEHYANOY, Mufti Rashid Ahmad), Karachi, Pakistan
+DESIGNATION (09/10/01): WADEHYANOY, Mufti Rashid Ahmad (a.k.a. AHMAD, Mufti Rasheed; a.k.a. LADEHYANOY, Mufti Rashid Ahmad; a.k.a. LUDHIANVI, Mufti Rashid Ahmad), Karachi, Pakistan
+LABEL: ____
+
+== P30
+REMOVAL (03/02/10): ZIA, Mohammad (a.k.a. ZIA, Ahmad), c/o Ahmed Shah s/o Painda Mohammad al-Karim Set, Peshawar, Pakistan; c/o Alam General Store Shop 17, Awami Market, Peshawar, Pakistan; c/o Zahir Shah s/o Murad Khan Ander Sher, Peshawar, Pakistan
+DESIGNATION (06/21/11): AMAN, Mohammed (a.k.a. AKHUND, Mohammad Aman; a.k.a. NOORZAI, Mullah Mad Aman Ustad; a.k.a. OMAN, Mullah Mohammed; a.k.a. "SANAULLAH"); DOB 1970; POB Bande Tumur Village, Maiwand District, Qandahar Province, Afghanistan
+LABEL: ____
+

@@ -1,0 +1,5 @@
+quantity,frailty_theta,estimate,ci_low,ci_high,design
+size_null,0,0.04,0.026,0.061,"interval-censored, full grid"
+power,0.5,0.062,0.044,0.087,"interval-censored, full grid"
+power,2.0,0.11,0.085,0.14,"interval-censored, full grid"
+power,4.0,0.16,0.133,0.191,"interval-censored, full grid, 600 datasets"

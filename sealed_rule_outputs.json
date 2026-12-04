@@ -1,0 +1,182 @@
+{
+ "P01": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "WADEHYANOY, Mufti Rashid Ahmad",
+  "designation": "LADEHYANOY, Mufti Rashid Ahmad"
+ },
+ "P02": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "MANSOUR-FATTOUH, Zeinab, Zurich, Switzerland",
+  "designation": "MANSOUR-FATTOUH, Zeinab, Zurich, Switzerland"
+ },
+ "P03": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "LADEHYANOY, Mufti Rashid Ahmad",
+  "designation": "WADEHYANOY, Mufti Rashid Ahmad"
+ },
+ "P04": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "MEHSUD, Hakimullah",
+  "designation": "MEHSUD, Hakimullah"
+ },
+ "P05": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "HABBASH, George",
+  "designation": "HABASH, George"
+ },
+ "P06": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "HUBER, Albert Friedrich Armand",
+  "designation": "HUBER, Albert Friedrich Armand"
+ },
+ "P07": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "SALAH, Muhammad",
+  "designation": "AL-BASHIR, Muhammad"
+ },
+ "P08": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "SALAH, Muhammad",
+  "designation": "ATIF, Muhammad"
+ },
+ "P09": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "LUDHIANVI, Mufti Rashid Ahmad",
+  "designation": "LADEHYANOY, Mufti Rashid Ahmad"
+ },
+ "P10": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "SALAH, Muhammad",
+  "designation": "ALBASHIR, Mohammed"
+ },
+ "P11": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "HABBASH, George",
+  "designation": "HABBASH, George"
+ },
+ "P12": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "LUDHIANVI, Mufti Rashid Ahmad",
+  "designation": "LUDHIANVI, Mufti Rashid Ahmad"
+ },
+ "P13": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "ALI, Abbas Abdi, Mogadishu, Somalia",
+  "designation": "ALI, Abbas Abdi, Mogadishu, Somalia"
+ },
+ "P14": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "ZIA, Mohammad",
+  "designation": "AZHAR, Mohammad"
+ },
+ "P15": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "SALAH, Muhammad",
+  "designation": "FACHRI, Muhammad"
+ },
+ "P16": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "SALAH, Muhammad",
+  "designation": "FACHRIA, Muhammad"
+ },
+ "P17": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "YULDASHEV, Tohir",
+  "designation": "YULDASHEV, Takhir"
+ },
+ "P18": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "ZIA, Mohammad",
+  "designation": "MAZHAR, Mohammed"
+ },
+ "P19": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "ZIA, Mohammad",
+  "designation": "ABRINI, Mohammad"
+ },
+ "P20": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "AHMAD, Mustafa Muhammad",
+  "designation": "AL-MANSUR, Salim Mustafa Muhammad"
+ },
+ "P21": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "ALI, Abdi Abdulaziz, Drabantvagen 21, Spanga 177 50, Sweden; DOB 01 Jan 1955",
+  "designation": "ALI, Abdi Abdulaziz, Drabantvagen 21, Spanga 177 50, Sweden; DOB 01 Jan 1955"
+ },
+ "P22": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "WADEHYANOY, Mufti Rashid Ahmad",
+  "designation": "WADEHYANOY, Mufti Rashid Ahmad"
+ },
+ "P23": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "LADEHYANOY, Mufti Rashid Ahmad",
+  "designation": "LADEHYANOY, Mufti Rashid Ahmad"
+ },
+ "P24": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "WADEHYANOY, Mufti Rashid Ahmad",
+  "designation": "LUDHIANVI, Mufti Rashid Ahmad"
+ },
+ "P25": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "ALI, Yusaf Ahmed, Hallbybacken 15, Spanga 70, Sweden; DOB 20 Nov 74",
+  "designation": "ALI, Yusaf Ahmed, Hallbybacken 15, Spanga 70, Sweden; DOB 20 Nov 1974"
+ },
+ "P26": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "HABASH, George",
+  "designation": "HABBASH, George"
+ },
+ "P27": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "LADEHYANOY, Mufti Rashid Ahmad",
+  "designation": "LUDHIANVI, Mufti Rashid Ahmad"
+ },
+ "P28": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "HABASH, George",
+  "designation": "HABASH, George"
+ },
+ "P29": {
+  "group": "ADD",
+  "rule": "rule2_alias",
+  "removal": "LUDHIANVI, Mufti Rashid Ahmad",
+  "designation": "WADEHYANOY, Mufti Rashid Ahmad"
+ },
+ "P30": {
+  "group": "REJ",
+  "rule": "no_rule_met_cand070",
+  "removal": "ZIA, Mohammad",
+  "designation": "AMAN, Mohammed"
+ }
+}

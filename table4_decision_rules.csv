@@ -1,0 +1,5 @@
+Condition,Status,Consequence
+"At least 1,000 individuals","Met (about 1,457)",Threshold passed
+At least 100 removal events,Not met (92 events),Verdict withheld
+Size between 3% and 7%,Met (about 4%),Threshold passed
+Power at least 80% at θ = 0.5,Not met (about 6%),Verdict withheld

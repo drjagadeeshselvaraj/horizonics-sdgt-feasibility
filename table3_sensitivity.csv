@@ -1,0 +1,6 @@
+Analysis,Condition,Estimate,Interval or detail,Replicates
+"Primary, exponential baseline","θ = 0.5, interval-censored",Power 6.2%,4.4% to 8.7%,500 datasets
+"Weibull baseline, shape 0.8",θ = 0.5; threshold 3.19,Power 8.3%,5.7% to 12.0%,300 datasets; threshold from 450
+"Weibull baseline, shape 1.25",θ = 0.5; threshold 3.24,Power 6.7%,4.4% to 10.1%,300 datasets; threshold from 450
+Within-month correlation (clustered alternative),Variance 0.5,Rejection 10.3%,Not a size estimate,300 datasets
+Within-month correlation (clustered alternative),Variance 0.8,Rejection 15.7%,Not a size estimate,300 datasets
