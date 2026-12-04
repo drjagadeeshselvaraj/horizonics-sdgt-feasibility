@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+n_sdn*.txt
+n_sd08.txt
+sdn/
